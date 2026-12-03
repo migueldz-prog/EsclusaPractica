@@ -7,3 +7,8 @@ Para ello he realizado distintos cambios:
 
 Probándolo después me caí en que si vuelves a pasar el sensor después de que la puerta este abierta se vuelve a activar. 
   Para arreglar esto en esclusa.gd en _on_sensor_body_entered de nuevo y puse otra condición para que si activaciones>0 -> return así la función no hace mas ahí. 
+
+Por ultimo he añadido una regla para el juego que es una cuenta atrás para completar el nivel.
+Para ello he creado: dos nuevas variables tiempo y perdido(bool), una función _process que es la encargada de manejar el tiempo y actualizo el marcador para que también saque el tiempo restante. Para la función he usado ayuda de la IA.
+
+Por lo que ahora el jugador tendrá que darse prisa para completar el nivel o si no perdera.
