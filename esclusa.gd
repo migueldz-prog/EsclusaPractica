@@ -13,6 +13,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_tree().reload_current_scene()
 
 func _on_sensor_body_entered(cuerpo: Node2D) -> void:
+	if baterias < 2: #si 2 es mayor que el n de baterias. Faltan baterias
+		$Estado.text = "Faltan baterías para abrir la puerta"
+		return
 	activaciones += 1
 	$Puerta/Forma.set_deferred("disabled", true)
 	$Puerta.hide()
